@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" data-langs="ko,en,ja" data-app="diary" data-page="privacy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보 처리방침 · 다꾸 일기장</title>
+<meta name="description" content="다꾸 일기장 개인정보 처리방침 — 기기에 저장되는 정보, 선택 로그인, 권한, 보관과 삭제.">
+<meta name="theme-color" content="#F5EFE1">
+<meta name="color-scheme" content="light">
+<style>
+:root{
+  --bg:#F5EFE1;--card:#FFFDF8;--card2:#FBF5E9;--ink:#3B2F2F;--ink-body:#564940;--ink2:#8A7A68;
+  --line:#E6D9C2;--line-soft:#EFE5D3;--accent:#AF554D;--accent-soft:#F7E7E1;
+  --accent-ink:#3B2F2F;--accent-on:#FBF6EA;--head-bg:rgba(250,246,237,.9);--chip-bg:#EDE3D1;
+  --mark-bg:#FFF8EC;--shadow:0 10px 30px rgba(84,62,36,.07);--shadow-sm:0 4px 16px rgba(84,62,36,.045);
+  --focus:#B8564F;--pill-shadow:0 1px 2px rgba(59,47,47,.22);
+}
+body{background-image:radial-gradient(1200px 520px at 50% -220px,#FBF6EA 0%,rgba(251,246,234,0) 70%);background-repeat:no-repeat}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.74;letter-spacing:-0.011em;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{color:var(--accent);text-underline-offset:3px}
+.site-head{position:sticky;top:0;z-index:30;background:var(--head-bg);-webkit-backdrop-filter:saturate(1.25) blur(14px);backdrop-filter:saturate(1.25) blur(14px);border-bottom:1px solid var(--line)}
+.head-inner{max-width:880px;margin:0 auto;padding:13px 20px 9px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);min-width:0}
+.brand-mark{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:var(--mark-bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.brand-mark img,.brand-mark svg{width:28px;height:28px;display:block}
+.brand-name{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand-name b{font-size:16.5px;font-weight:800;letter-spacing:-0.02em;white-space:nowrap}
+.brand-name small{font-size:11px;color:var(--ink2);letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-switch{flex:0 0 auto;display:inline-flex;background:var(--chip-bg);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink2);font:inherit;font-size:13px;font-weight:700;line-height:1;padding:0 11px;height:36px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang-switch button[aria-pressed="true"]{background:var(--accent-ink);color:var(--accent-on);box-shadow:var(--pill-shadow)}
+.lang-switch button:focus-visible,.tabs a:focus-visible,.btn-mail:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:10px}
+.tabs{max-width:880px;margin:0 auto;padding:0 20px 11px;display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:13.5px;font-weight:700;padding:0 14px;height:38px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.tabs a:hover{background:var(--chip-bg)}
+.tabs a[aria-current="page"]{background:var(--accent-ink);color:var(--accent-on);border-color:transparent}
+main{max-width:880px;margin:0 auto;padding:24px 20px 56px}
+html.js .doc{display:none}
+html.js[data-lang="ko"] .doc[lang="ko"],html.js[data-lang="en"] .doc[lang="en"],html.js[data-lang="ja"] .doc[lang="ja"]{display:block;animation:docIn .26s ease both}
+@keyframes docIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 26px 24px;box-shadow:var(--shadow);margin:0 0 16px}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;margin:0 0 12px}
+h1{font-size:clamp(25px,5.4vw,34px);line-height:1.22;letter-spacing:-0.025em;margin:0 0 8px;font-weight:800}
+.updated{color:var(--ink2);font-size:13.5px;margin:0}
+.lede{font-size:16.5px;color:var(--ink-body);margin:14px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:14px 0;box-shadow:var(--shadow-sm)}
+h2{font-size:19px;line-height:1.35;letter-spacing:-0.015em;margin:0 0 6px;display:flex;align-items:center;gap:9px}
+h2 .num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:27px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:800;letter-spacing:0}
+h3{font-size:16.5px;line-height:1.45;margin:18px 0 4px;letter-spacing:-0.01em}
+h3:first-child{margin-top:0}
+p{margin:8px 0}
+.card p:last-child,.card ul:last-child,.card .note:last-child{margin-bottom:0}
+ul{margin:8px 0 4px;padding-left:1.25em}
+li{margin:5px 0;padding-left:2px}
+li::marker{color:var(--accent)}
+strong{font-weight:700}
+.nw{white-space:nowrap}
+.note{font-size:13.5px;color:var(--ink2);margin-top:10px}
+.qa .item{padding:16px 0;border-top:1px solid var(--line-soft)}
+.qa .item:first-child{border-top:0;padding-top:2px}
+.qa .item:last-child{padding-bottom:0}
+.qa h3{margin:0 0 4px;font-size:16.5px}
+.qa p{margin:0;color:var(--ink-body)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:14px 15px;background:var(--card2);display:flex;flex-direction:column;gap:6px}
+.plan-name{font-weight:800;font-size:15.5px;line-height:1.35}
+.plan-name small{display:block;font-weight:600;font-size:12.5px;color:var(--ink2);margin-top:2px;letter-spacing:0}
+.plan-price{font-size:19px;font-weight:800;letter-spacing:-0.01em;line-height:1.25}
+.plan-price small{display:block;font-size:12.5px;font-weight:600;color:var(--ink2);margin-top:2px}
+.callout{background:var(--accent-soft);border:1px solid var(--line);border-radius:14px;padding:12px 15px;font-size:14.5px;color:var(--ink-body);margin:12px 0 0}
+.info-grid{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:10px 0 0;font-size:15px}
+.info-grid dt{color:var(--ink2);font-weight:600;margin:0}
+.info-grid dd{margin:0;font-weight:700}
+.btn-mail{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--accent-ink);color:var(--accent-on);font-weight:800;font-size:15px;padding:0 18px;min-height:46px;border-radius:14px;margin:10px 0 0}
+.btn-mail:hover{filter:brightness(1.07)}
+.site-foot{border-top:1px solid var(--line);padding:26px 20px 46px;text-align:center;color:var(--ink2);font-size:13px;line-height:1.8}
+.foot-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+.foot-links a{color:var(--ink-body);text-decoration:none;font-weight:700}
+.foot-links a:hover{text-decoration:underline}
+.site-foot a{color:var(--accent)}
+@media (max-width:620px){
+  .head-inner{padding:11px 14px 8px}
+  .tabs{padding:0 14px 10px}
+  main{padding:16px 12px 44px}
+  .hero{padding:20px 17px 18px;border-radius:20px}
+  .card{padding:16px 16px;border-radius:17px;margin:11px 0}
+  .plans{grid-template-columns:1fr}
+  .brand-name small{display:none}
+  .lang-switch button{padding:0 9px;font-size:12.5px}
+  .info-grid{grid-template-columns:1fr;gap:2px 0}
+  .info-grid dt{margin-top:8px;font-size:13px}
+}
+@media (max-width:360px){
+  .brand-name{display:none}
+  .lang-switch button{padding:0 8px;font-size:12px}
+  .head-inner{gap:6px}
+}
+@media (prefers-reduced-motion:reduce){html.js[data-lang] .doc{animation:none!important}}
+@media print{
+  .site-head{position:static;background:none}
+  .lang-switch,.tabs{display:none}
+  html.js .doc{display:none!important}
+  html.js[data-lang="ko"] .doc[lang="ko"],html.js[data-lang="en"] .doc[lang="en"],html.js[data-lang="ja"] .doc[lang="ja"]{display:block!important;animation:none!important}
+  body{background:#fff}
+  .card,.hero{box-shadow:none}
+}
+</style>
+<script>
+(function(){var d=document.documentElement;d.className=(d.className?d.className+' ':'')+'js';
+var langs=(d.getAttribute('data-langs')||'en,ko,ja').split(',');
+var q=null;try{q=new URLSearchParams(location.search).get('lang');}catch(e){}
+var s=null;try{s=localStorage.getItem('legal.lang');}catch(e){}
+var n='';try{n=String(navigator.language||'en').toLowerCase();}catch(e){}
+var p=q||s||(n.indexOf('ko')===0?'ko':n.indexOf('ja')===0?'ja':n.indexOf('en')===0?'en':'en');
+if(langs.indexOf(p)<0)p='en';
+d.setAttribute('data-lang',p);d.setAttribute('lang',p);})();
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <div class="brand"><span class="brand-mark"><img src="data:image/png;base64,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" alt="" width="28" height="28"></span><span class="brand-name"><b>Daku Diary</b><small>다꾸 일기장 · ダク ダイアリー</small></span></div>
+    <div class="lang-switch" role="group" aria-label="Language · 언어 · 言語"><button type="button" data-lang-btn="ko" lang="ko">한국어</button><button type="button" data-lang-btn="en" lang="en">English</button><button type="button" data-lang-btn="ja" lang="ja">日本語</button></div>
+  </div>
+  <nav class="tabs" aria-label="Documents"><a data-nav="privacy" data-href="privacy.html" href="privacy.html" aria-current="page">Privacy Policy</a><a data-nav="terms" data-href="terms.html" href="terms.html">Terms of Use</a><a data-nav="support" data-href="support.html" href="support.html">Help & Support</a></nav>
+</header>
+<main id="main">
+<section class="doc" lang="ko" id="doc-ko">
+<div class="hero"><span class="kicker">다꾸 일기장 · 개인정보</span><h1>개인정보 처리방침</h1><p class="updated">시행일 및 최종 업데이트: 2026년 12월 28일</p><p class="lede">다꾸 일기장은 광고 없이, 계정 없이도 쓸 수 있는 일기 앱입니다. 이 페이지는 앱이 어떤 정보를 어떻게 다루는지 쉬운 말로 설명합니다.</p></div><section class="card"><h2><span class="num">1</span><span>한 줄 요약</span></h2><p>다꾸 일기장은 계정 없이도 이 아이폰에서 바로 동작합니다. 일기를 내 계정에 클라우드로 보관하고 싶을 때만 Apple 또는 Google로 로그인하면 됩니다. 앱 안에 광고·분석·추적 도구가 전혀 없습니다.</p></section><section class="card"><h2><span class="num">2</span><span>무엇을 어디에 저장하나요</span></h2><p>글, 스티커, 사진, 형광펜, 설정, 속지 선택은 이 기기의 앱 저장 공간에 저장됩니다. 넣은 사진은 앱 전용 폴더로 복사되어, 사진첩을 정리해도 일기가 깨지지 않습니다.</p><p>로그인하면 일기 페이지·사진·구매 상태가 내 계정에 동기화되어 저희 서버(Cloudflare Workers/D1)에 보관되고, 폰을 바꾸거나 다시 설치해도 되살릴 수 있습니다. 로그인하지 않으면 서버로 올라가는 데이터는 없습니다.</p></section><section class="card"><h2><span class="num">3</span><span>Apple·Google 로그인 (선택)</span></h2><p>로그인은 선택입니다. Apple 또는 Google이 발급한 신원 토큰을 확인해 제공자 계정 ID로 계정을 만듭니다. 앱에 표시할 이메일·이름은 사용자가 제공하기로 한 경우에만 저장합니다. Apple·Google 비밀번호는 받지 않고 묻지도 않습니다. 로그인 세션은 약 60일 동안 유지되며 해시된 토큰으로 서버 데이터베이스에 보관합니다.</p></section><section class="card"><h2><span class="num">4</span><span>앱이 요청할 수 있는 권한</span></h2><ul><li><strong>사진 선택</strong>: 시스템 사진 선택기로 고른 사진만 페이지에 넣습니다. 앱이 사진첩 전체를 뒤지지 않습니다.</li><li><strong>사진 추가</strong>: 완성한 페이지를 사진첩에 저장할 때만 ‘추가’ 권한을 묻고, 다른 사진은 볼 수 없습니다.</li><li><strong>Face ID·기기 암호</strong>: 앱 잠금을 켰을 때 잠금을 풀기 위해서만 쓰며, 확인은 iOS가 하고 앱은 생체 정보를 받지 않습니다.</li></ul></section><section class="card"><h2><span class="num">5</span><span>직접 만드는 백업 파일</span></h2><p>백업을 내보내면 기록과 사진이 담긴 JSON 파일을 만들어 iOS 공유 화면에 넘깁니다. 파일을 어디에 둘지(파일 앱, iCloud Drive, AirDrop 등)는 전적으로 사용자가 정하며, 저희에게 사본이 전달되지 않습니다.</p></section><section class="card"><h2><span class="num">6</span><span>결제</span></h2><p>평생이용권·연간 구독·스티커 테마팩은 Apple 인앱 결제로 판매합니다. 결제와 영수증 처리는 Apple이 하고, 앱은 해당 상품을 보유하고 있는지만 확인합니다. 결제 정보는 저희에게 전달되지 않습니다.</p></section><section class="card"><h2><span class="num">7</span><span>제3자 및 국외 이전</span></h2><p>앱에는 광고·분석·크래시 수집·소셜 SDK가 없으며, 광고·추적 목적으로 제3자와 데이터를 공유하지 않습니다. 함께 쓰는 서비스는 아래와 같습니다.</p><ul><li><strong>Apple Inc.</strong>(미국 등): App Store 결제와 영수증 확인. 결제 정보는 Apple이 처리합니다.</li><li><strong>Apple Inc.·Google LLC</strong>(미국 등): 로그인 확인 — 제공자 계정 ID와 사용자가 제공하기로 한 이메일·이름만 받습니다.</li><li><strong>Cloudflare, Inc.</strong>(미국 등): 클라우드에 로그인한 경우 일기·사진 동기화 데이터 보관.</li></ul><p>로그인하지 않으면 외부 서비스는 Apple App Store뿐입니다.</p></section><section class="card"><h2><span class="num">8</span><span>보관과 삭제</span></h2><p>계정을 만들지 않으면 기록은 사용자가 지울 때까지 기기에 남아 있습니다. 설정 → 이 기기의 모든 데이터 지우기로 전부 지우거나, 앱을 삭제하면 앱 데이터도 함께 지워집니다.</p><p>로그인한 경우 일기·사진·구매 상태는 사용자가 지울 때까지 계정에 보관됩니다. 설정 → 클라우드 계정 → 계정 삭제로 언제든 계정을 삭제할 수 있고, 계정·로그인 세션·클라우드의 모든 일기·사진·구매 상태가 즉시 영구 삭제됩니다. 이 기기의 일기는 따로 지울 수도 있습니다.</p></section><section class="card"><h2><span class="num">9</span><span>어린이</span></h2><p>다꾸 일기장은 어린이의 개인정보를 알면서 수집하지 않으며, 광고·소셜 기능·다른 사람과 공유되는 콘텐츠가 없습니다.</p></section><section class="card"><h2><span class="num">10</span><span>방침 변경</span></h2><p>방침이 바뀌면 앱 안의 이 페이지와 ‘최종 업데이트’ 날짜를 고칩니다. 중요한 변경은 앱 안에서도 안내합니다.</p></section><section class="card"><h2>운영자 및 문의</h2><dl class="info-grid"><dt>운영자(개인정보 보호책임자)</dt><dd>정세원</dd><dt>상호</dt><dd>위!아워즈</dd><dt>이메일</dt><dd><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></dd></dl><p class="note">개인정보 열람·정정·삭제 요청은 위 이메일로 보내주시면 영업일 기준 2일 안에 답장드립니다.</p></section>
+</section>
+<section class="doc" lang="en" id="doc-en">
+<div class="hero"><span class="kicker">DAKU DIARY · PRIVACY</span><h1>Privacy Policy</h1><p class="updated">Effective and last updated: December 28, 2026</p><p class="lede">Daku Diary is an ad-free journal that works without an account. This page explains, in plain language, what information the app handles and why.</p></div><section class="card"><h2><span class="num">1</span><span>The short version</span></h2><p>Daku Diary works on your iPhone without an account. You only need to sign in with Apple or Google if you want to keep a cloud copy of your diary in your account. There are no ads and no analytics or tracking tools in the app.</p></section><section class="card"><h2><span class="num">2</span><span>What is stored, and where</span></h2><p>Your writing, stickers, photos, highlighter marks, settings and paper choices are saved in the app’s storage on this device. Photos you add are copied into the app’s own folder, so your diary keeps working even if you tidy your photo library.</p><p>If you sign in, your diary pages, photos and purchase status are synced to your account and kept on our server (Cloudflare Workers/D1), so you can restore them on a new phone or after reinstalling. If you do not sign in, nothing is uploaded.</p></section><section class="card"><h2><span class="num">3</span><span>Signing in with Apple or Google (optional)</span></h2><p>Sign-in is optional. We verify the identity token issued by Apple or Google and create an account identified by your provider account ID. We store the email address or name you choose to share only so the app can show which account is signed in. We never receive your Apple or Google password and never ask for it. Login sessions last about 60 days and are kept as hashed tokens in our database.</p></section><section class="card"><h2><span class="num">4</span><span>Permissions the app may ask for</span></h2><ul><li><strong>Photos (picker)</strong>: you choose photos with the system photo picker to place them on a page. The app does not browse your photo library.</li><li><strong>Photos (add only)</strong>: asking to “add” lets the app save a finished page to your photo library — it cannot see your other photos.</li><li><strong>Face ID / device passcode</strong>: used only to unlock the app when App Lock is on. The check is done by iOS; the app never receives your biometric data.</li></ul></section><section class="card"><h2><span class="num">5</span><span>Backups you create</span></h2><p>When you export a backup file, the app writes a JSON file containing your entries and photos and hands it to the iOS share sheet. Where that file goes (Files, iCloud Drive, AirDrop, another app) is your choice. We never receive a copy.</p></section><section class="card"><h2><span class="num">6</span><span>Purchases</span></h2><p>Lifetime access, the annual subscription and sticker theme packs are sold through Apple In-App Purchase. Apple processes the payment and provides the purchase receipt; the app only reads whether a product is owned. We do not receive your payment details.</p></section><section class="card"><h2><span class="num">7</span><span>Third parties and international transfer</span></h2><p>The app contains no advertising, analytics, crash-reporting or social SDKs, and we do not share data with third parties for advertising or tracking. The services involved are:</p><ul><li><strong>Apple Inc.</strong> (USA and others): App Store purchases and receipt checks. Apple handles payment details.</li><li><strong>Apple Inc. and Google LLC</strong> (USA and others): sign-in verification — we receive only your provider account ID and the email address or name you choose to share.</li><li><strong>Cloudflare, Inc.</strong> (USA and others): storage of synced diary and photo data if you sign in to the cloud.</li></ul><p>If you never sign in, the only outside service is Apple’s App Store.</p></section><section class="card"><h2><span class="num">8</span><span>Retention and deletion</span></h2><p>Without an account, your data stays on the device until you delete it: Settings → Erase all data on this device, or delete the app (its data is removed with it).</p><p>If you sign in, your diary, photos and purchase status stay in your account until you delete them. You can delete your account at any time in Settings → Cloud account → Delete account; this permanently removes your account, login sessions and all cloud diary entries, photos and purchase status immediately. You can also erase the diary on this device separately.</p></section><section class="card"><h2><span class="num">9</span><span>Children</span></h2><p>Daku Diary does not knowingly collect personal information from children. There are no ads, no social features and no content shared with others.</p></section><section class="card"><h2><span class="num">10</span><span>Changes to this policy</span></h2><p>If this policy changes, we will update this page and the “Last updated” date in the app. We will also tell you about significant changes inside the app.</p></section><section class="card"><h2>Operator and contact</h2><dl class="info-grid"><dt>Operator (data protection contact)</dt><dd>Jeong Sewon</dd><dt>Trade name</dt><dd>we!ours</dd><dt>Email</dt><dd><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></dd></dl><p class="note">To request access, correction or deletion of your data, email us and we will reply within 2 business days.</p></section>
+</section>
+<section class="doc" lang="ja" id="doc-ja">
+<div class="hero"><span class="kicker">ダク ダイアリー · プライバシー</span><h1>プライバシーポリシー</h1><p class="updated">施行日・最終更新: 2026年12月28日</p><p class="lede">ダク ダイアリーは、広告なし・アカウントなしでも使える日記アプリです。このページでは、アプリが扱う情報とその目的をわかりやすく説明します。</p></div><section class="card"><h2><span class="num">1</span><span>ひとことで言うと</span></h2><p>ダク ダイアリーはアカウントなしでもこの iPhone ですぐ使えます。日記をアカウントにクラウド保存したいときだけ Apple または Google でログインしてください。広告・分析・追跡ツールは一切入っていません。</p></section><section class="card"><h2><span class="num">2</span><span>保存されるもの・場所</span></h2><p>文章、シール、写真、マーカー、設定、紙面の選択は、この端末のアプリ保存領域に保存されます。追加した写真はアプリ専用フォルダにコピーされるので、写真ライブラリを整理しても日記は崩れません。</p><p>ログインすると日記・写真・購入状態がアカウントに同期され、こちらのサーバー(Cloudflare Workers/D1)に保管されるので、機種変更や再インストール後も復元できます。ログインしない場合、サーバーへの送信はありません。</p></section><section class="card"><h2><span class="num">3</span><span>Apple・Google ログイン(任意)</span></h2><p>ログインは任意です。Apple または Google が発行した ID トークンを確認し、提供元のアカウント ID でアカウントを作ります。アプリに表示するメールアドレスや名前は、利用者が共有を選んだ場合だけ保存します。Apple・Google のパスワードは受け取らず、尋ねることもありません。ログインセッションは約60日間有効で、ハッシュ化したトークンとしてサーバーのデータベースに保管します。</p></section><section class="card"><h2><span class="num">4</span><span>アプリが求めることがある権限</span></h2><ul><li><strong>写真を選択</strong>: システムの写真ピッカーで選んだ写真だけをページに置きます。ライブラリ全体を読み込むことはありません。</li><li><strong>写真に追加</strong>: 完成ページを写真ライブラリに保存するときだけ「追加」を求め、他の写真は見られません。</li><li><strong>Face ID／パスコード</strong>: アプリロックをオンにしたときの解除だけに使い、確認は iOS が行うためアプリは生体情報を受け取りません。</li></ul></section><section class="card"><h2><span class="num">5</span><span>自分で作るバックアップ</span></h2><p>バックアップを書き出すと、記録と写真を含む JSON ファイルを作り iOS の共有シートに渡します。保存先(ファイル、iCloud Drive、AirDrop など)は利用者が選び、こちらに写しは届きません。</p></section><section class="card"><h2><span class="num">6</span><span>購入について</span></h2><p>買い切り・年額サブスクリプション・シールテーマパックは Apple の App 内課金で販売します。支払いとレシートの処理は Apple が行い、アプリは商品を所有しているかだけを確認します。支払い情報はこちらに届きません。</p></section><section class="card"><h2><span class="num">7</span><span>第三者と国外移転</span></h2><p>広告・分析・クラッシュ収集・ソーシャル SDK はなく、広告・追跡目的で第三者とデータを共有しません。利用するサービスは次のとおりです。</p><ul><li><strong>Apple Inc.</strong>(米国など): App Store の購入とレシート確認。支払い情報は Apple が処理します。</li><li><strong>Apple Inc.・Google LLC</strong>(米国など): ログイン確認 — 提供元アカウント ID と、利用者が共有を選んだメールアドレス・名前のみ受領します。</li><li><strong>Cloudflare, Inc.</strong>(米国など): クラウドにログインした場合の日記・写真同期データの保管。</li></ul><p>ログインしない場合、外部サービスは Apple App Store のみです。</p></section><section class="card"><h2><span class="num">8</span><span>保管と削除</span></h2><p>アカウントを作らない場合、記録は利用者が消すまで端末に残ります。設定 →「この端末のデータをすべて消去」で全消去するか、アプリを削除するとデータも一緒に消えます。</p><p>ログインした場合、日記・写真・購入状態は利用者が消すまでアカウントに保管されます。設定 → クラウドアカウント → アカウントを削除からいつでもアカウントを削除でき、アカウント・ログインセッション・クラウドのすべての日記・写真・購入状態がすぐに完全削除されます。この端末の日記だけを別に消すこともできます。</p></section><section class="card"><h2><span class="num">9</span><span>お子さまについて</span></h2><p>ダク ダイアリーはお子さまの個人情報を故意に収集しません。広告・ソーシャル機能・他者と共有されるコンテンツもありません。</p></section><section class="card"><h2><span class="num">10</span><span>ポリシーの変更</span></h2><p>内容が変わる場合はアプリ内のこのページと「最終更新」日を更新します。重要な変更はアプリ内でもお知らせします。</p></section><section class="card"><h2>運営者・お問い合わせ</h2><dl class="info-grid"><dt>運営者(個人情報保護担当)</dt><dd>ジョン・セウォン(정세원)</dd><dt>屋号</dt><dd>we!ours</dd><dt>メール</dt><dd><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></dd></dl><p class="note">開示・訂正・削除などのご請求は上記メールへ。営業日2日以内に返信します。</p></section>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="foot-links"><a data-nav="privacy" data-href="privacy.html" href="privacy.html">Privacy Policy</a><a data-nav="terms" data-href="terms.html" href="terms.html">Terms of Use</a><a data-nav="support" data-href="support.html" href="support.html">Help & Support</a></div>
+  <p>© 2026 we!ours · Daku Diary</p>
+  <p><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></p>
+</footer>
+<script>
+(function(){
+var KEY='legal.lang';
+var H=document.documentElement;
+var LANGS=["ko", "en", "ja"];
+var TITLES={"ko": "개인정보 처리방침 · 다꾸 일기장", "en": "Privacy Policy · Daku Diary", "ja": "プライバシーポリシー · ダク ダイアリー"};
+var DESCS={"ko": "다꾸 일기장 개인정보 처리방침 — 기기에 저장되는 정보, 선택 로그인, 권한, 보관과 삭제.", "en": "Daku Diary Privacy Policy — what is stored on your device, optional sign-in, permissions, retention and deletion.", "ja": "ダク ダイアリー プライバシーポリシー — 端末に保存される情報、任意のログイン、権限、保管と削除。"};
+var LABELS={"ko": {"privacy": "개인정보 처리방침", "terms": "이용약관", "support": "도움말·문의"}, "en": {"privacy": "Privacy Policy", "terms": "Terms of Use", "support": "Help & Support"}, "ja": {"privacy": "プライバシー", "terms": "利用規約", "support": "サポート"}};
+var btns=Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+var navs=Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+function apply(lang,persist){
+  if(LANGS.indexOf(lang)<0)lang=LANGS[0];
+  H.setAttribute('data-lang',lang);H.setAttribute('lang',lang);
+  if(persist){try{localStorage.setItem(KEY,lang);}catch(e){}}
+  if(TITLES[lang])document.title=TITLES[lang];
+  var md=document.querySelector('meta[name="description"]');
+  if(md&&DESCS[lang])md.setAttribute('content',DESCS[lang]);
+  btns.forEach(function(b){var on=b.getAttribute('data-lang-btn')===lang;b.setAttribute('aria-pressed',on?'true':'false');});
+  navs.forEach(function(a){
+    var k=a.getAttribute('data-nav');
+    if(LABELS[lang]&&LABELS[lang][k])a.textContent=LABELS[lang][k];
+    var base=a.getAttribute('data-href');
+    if(base){a.setAttribute('href',base+'?lang='+lang);}
+  });
+}
+btns.forEach(function(b){b.addEventListener('click',function(){
+  var lang=b.getAttribute('data-lang-btn');apply(lang,true);
+  try{history.replaceState(null,'',location.pathname+'?lang='+lang+location.hash);}catch(e){}
+});});
+apply(H.getAttribute('data-lang')||'en',false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-langs="ko,en" data-app="saebyeok" data-page="support">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>도움말·문의 · 새벽사유</title>
+<meta name="description" content="새벽사유 도움말 — 구독 해지와 환불, 계정과 기록, AI 답변 안내, 위급 시 연락처.">
+<meta name="theme-color" content="#090B10">
+<meta name="color-scheme" content="dark">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#090B10;--card:#111622;--card2:#151B29;--ink:#EEF1F9;--ink-body:#C9D1E4;--ink2:#8E9AB3;
+  --line:#222A3C;--line-soft:#1A2131;--accent:#93ACFF;--accent-soft:rgba(124,155,255,.13);
+  --accent-ink:#7C9BFF;--accent-on:#081022;--head-bg:rgba(9,11,16,.88);--chip-bg:#141A27;
+  --mark-bg:#121826;--shadow:0 16px 40px rgba(0,0,0,.45);--shadow-sm:0 6px 20px rgba(0,0,0,.28);
+  --focus:#9DB4FF;--pill-shadow:0 2px 10px rgba(124,155,255,.25);
+}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 420px at 50% -140px,rgba(124,155,255,.16),rgba(124,155,255,0) 70%);pointer-events:none}
+body{background-image:radial-gradient(1100px 600px at 85% 110%,rgba(124,155,255,.07),rgba(124,155,255,0) 70%);background-repeat:no-repeat}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.74;letter-spacing:-0.011em;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{color:var(--accent);text-underline-offset:3px}
+.site-head{position:sticky;top:0;z-index:30;background:var(--head-bg);-webkit-backdrop-filter:saturate(1.25) blur(14px);backdrop-filter:saturate(1.25) blur(14px);border-bottom:1px solid var(--line)}
+.head-inner{max-width:880px;margin:0 auto;padding:13px 20px 9px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);min-width:0}
+.brand-mark{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:var(--mark-bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.brand-mark img,.brand-mark svg{width:28px;height:28px;display:block}
+.brand-name{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand-name b{font-size:16.5px;font-weight:800;letter-spacing:-0.02em;white-space:nowrap}
+.brand-name small{font-size:11px;color:var(--ink2);letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-switch{flex:0 0 auto;display:inline-flex;background:var(--chip-bg);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink2);font:inherit;font-size:13px;font-weight:700;line-height:1;padding:0 11px;height:36px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang-switch button[aria-pressed="true"]{background:var(--accent-ink);color:var(--accent-on);box-shadow:var(--pill-shadow)}
+.lang-switch button:focus-visible,.tabs a:focus-visible,.btn-mail:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:10px}
+.tabs{max-width:880px;margin:0 auto;padding:0 20px 11px;display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-size:13.5px;font-weight:700;padding:0 14px;height:38px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.tabs a:hover{background:var(--chip-bg)}
+.tabs a[aria-current="page"]{background:var(--accent-ink);color:var(--accent-on);border-color:transparent}
+main{max-width:880px;margin:0 auto;padding:24px 20px 56px}
+html.js .doc{display:none}
+html.js[data-lang="ko"] .doc[lang="ko"],html.js[data-lang="en"] .doc[lang="en"],html.js[data-lang="ja"] .doc[lang="ja"]{display:block;animation:docIn .26s ease both}
+@keyframes docIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 26px 24px;box-shadow:var(--shadow);margin:0 0 16px}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 11px;margin:0 0 12px}
+h1{font-size:clamp(25px,5.4vw,34px);line-height:1.22;letter-spacing:-0.025em;margin:0 0 8px;font-weight:800}
+.updated{color:var(--ink2);font-size:13.5px;margin:0}
+.lede{font-size:16.5px;color:var(--ink-body);margin:14px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:14px 0;box-shadow:var(--shadow-sm)}
+h2{font-size:19px;line-height:1.35;letter-spacing:-0.015em;margin:0 0 6px;display:flex;align-items:center;gap:9px}
+h2 .num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:27px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:800;letter-spacing:0}
+h3{font-size:16.5px;line-height:1.45;margin:18px 0 4px;letter-spacing:-0.01em}
+h3:first-child{margin-top:0}
+p{margin:8px 0}
+.card p:last-child,.card ul:last-child,.card .note:last-child{margin-bottom:0}
+ul{margin:8px 0 4px;padding-left:1.25em}
+li{margin:5px 0;padding-left:2px}
+li::marker{color:var(--accent)}
+strong{font-weight:700}
+.nw{white-space:nowrap}
+.note{font-size:13.5px;color:var(--ink2);margin-top:10px}
+.qa .item{padding:16px 0;border-top:1px solid var(--line-soft)}
+.qa .item:first-child{border-top:0;padding-top:2px}
+.qa .item:last-child{padding-bottom:0}
+.qa h3{margin:0 0 4px;font-size:16.5px}
+.qa p{margin:0;color:var(--ink-body)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:14px 15px;background:var(--card2);display:flex;flex-direction:column;gap:6px}
+.plan-name{font-weight:800;font-size:15.5px;line-height:1.35}
+.plan-name small{display:block;font-weight:600;font-size:12.5px;color:var(--ink2);margin-top:2px;letter-spacing:0}
+.plan-price{font-size:19px;font-weight:800;letter-spacing:-0.01em;line-height:1.25}
+.plan-price small{display:block;font-size:12.5px;font-weight:600;color:var(--ink2);margin-top:2px}
+.callout{background:var(--accent-soft);border:1px solid var(--line);border-radius:14px;padding:12px 15px;font-size:14.5px;color:var(--ink-body);margin:12px 0 0}
+.info-grid{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:10px 0 0;font-size:15px}
+.info-grid dt{color:var(--ink2);font-weight:600;margin:0}
+.info-grid dd{margin:0;font-weight:700}
+.btn-mail{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--accent-ink);color:var(--accent-on);font-weight:800;font-size:15px;padding:0 18px;min-height:46px;border-radius:14px;margin:10px 0 0}
+.btn-mail:hover{filter:brightness(1.07)}
+.site-foot{border-top:1px solid var(--line);padding:26px 20px 46px;text-align:center;color:var(--ink2);font-size:13px;line-height:1.8}
+.foot-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+.foot-links a{color:var(--ink-body);text-decoration:none;font-weight:700}
+.foot-links a:hover{text-decoration:underline}
+.site-foot a{color:var(--accent)}
+@media (max-width:620px){
+  .head-inner{padding:11px 14px 8px}
+  .tabs{padding:0 14px 10px}
+  main{padding:16px 12px 44px}
+  .hero{padding:20px 17px 18px;border-radius:20px}
+  .card{padding:16px 16px;border-radius:17px;margin:11px 0}
+  .plans{grid-template-columns:1fr}
+  .brand-name small{display:none}
+  .lang-switch button{padding:0 9px;font-size:12.5px}
+  .info-grid{grid-template-columns:1fr;gap:2px 0}
+  .info-grid dt{margin-top:8px;font-size:13px}
+}
+@media (max-width:360px){
+  .brand-name{display:none}
+  .lang-switch button{padding:0 8px;font-size:12px}
+  .head-inner{gap:6px}
+}
+@media (prefers-reduced-motion:reduce){html.js[data-lang] .doc{animation:none!important}}
+@media print{
+  .site-head{position:static;background:none}
+  .lang-switch,.tabs{display:none}
+  html.js .doc{display:none!important}
+  html.js[data-lang="ko"] .doc[lang="ko"],html.js[data-lang="en"] .doc[lang="en"],html.js[data-lang="ja"] .doc[lang="ja"]{display:block!important;animation:none!important}
+  body{background:#fff}
+  .card,.hero{box-shadow:none}
+}
+</style>
+<script>
+(function(){var d=document.documentElement;d.className=(d.className?d.className+' ':'')+'js';
+var langs=(d.getAttribute('data-langs')||'en,ko,ja').split(',');
+var q=null;try{q=new URLSearchParams(location.search).get('lang');}catch(e){}
+var s=null;try{s=localStorage.getItem('legal.lang');}catch(e){}
+var n='';try{n=String(navigator.language||'en').toLowerCase();}catch(e){}
+var p=q||s||(n.indexOf('ko')===0?'ko':n.indexOf('ja')===0?'ja':n.indexOf('en')===0?'en':'en');
+if(langs.indexOf(p)<0)p='en';
+d.setAttribute('data-lang',p);d.setAttribute('lang',p);})();
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.6 3.3a9.2 9.2 0 1 0 5.2 14.9A8.1 8.1 0 0 1 15.6 3.3z" fill="#7C9BFF"/><circle cx="18.5" cy="6.3" r="1.25" fill="#C9D6FF"/><circle cx="21" cy="9.2" r=".7" fill="#8FA9FF"/></svg></span><span class="brand-name"><b>Dawn Musings</b><small>새벽사유</small></span></div>
+    <div class="lang-switch" role="group" aria-label="Language · 언어 · 言語"><button type="button" data-lang-btn="ko" lang="ko">한국어</button><button type="button" data-lang-btn="en" lang="en">English</button></div>
+  </div>
+  <nav class="tabs" aria-label="Documents"><a data-nav="privacy" data-href="privacy.html" href="privacy.html">Privacy Policy</a><a data-nav="terms" data-href="terms.html" href="terms.html">Terms of Use</a><a data-nav="support" data-href="support.html" href="support.html" aria-current="page">Help & Support</a></nav>
+</header>
+<main id="main">
+<section class="doc" lang="ko" id="doc-ko">
+<div class="hero"><span class="kicker">새벽사유 · 도움말</span><h1>도움말·문의</h1><p class="updated">시행일 및 최종 업데이트: 2026년 12월 28일</p><p class="lede">자주 묻는 질문을 모았습니다. 해결되지 않으면 아래 이메일로 알려주세요. 영업일 기준 2일 안에 답장드립니다.</p></div><section class="card"><div class="qa"><div class="item"><h3>새벽사유는 어떤 앱인가요?</h3><p>혼자 생각하면 자꾸 같은 자리를 도는 고민을 적으면, 철학자의 관점을 참고해 AI가 질문하거나 답을 들려주는 일기 앱입니다. 질문받기(스스로 답을 찾도록 질문), 답 듣기(왜 힘든지 풀어보고 오늘 할 일 찾기), 여섯 철학자(소크라테스·아리스토텔레스·에픽테토스·장자·공자·니체)의 관점, 이어서 이야기하기, 며칠 뒤 다짐 돌아보기를 제공합니다.</p></div><div class="item"><h3>답변은 어떻게 받나요? 구독이 꼭 필요한가요?</h3><p>답변은 구독자만 받을 수 있으며 한 달 200번(하루 20번까지)입니다. 무료 답변은 제공하지 않습니다. 구독하지 않은 상태에서 답변을 누르면 구독 화면이 열립니다.</p></div><div class="item"><h3>구독 가격은 얼마인가요?</h3><p>월간 ₩7,900, 연간 ₩69,000(월 환산 약 ₩5,750)입니다. 무료 체험은 없습니다. 실제 가격은 앱 화면에 표시되는 금액을 따르며, 다른 국가에서는 Apple 또는 Google이 현지 통화로 정합니다.</p></div><div class="item"><h3>구독은 어떻게 해지하나요?</h3><p>아이폰: 설정 → 내 이름 → 구독에서 새벽사유를 선택해 해지합니다.<br>안드로이드: Google Play 앱 → 프로필 → 결제 및 구독 → 구독에서 새벽사유를 선택해 해지합니다.<br>앱을 지워도 구독은 자동으로 해지되지 않습니다.</p></div><div class="item"><h3>환불은 어떻게 받나요?</h3><p>App Store 결제의 환불은 Apple(reportaproblem.apple.com)에서 신청하고, Google Play 결제의 환불은 Google Play 고객센터를 통해 신청합니다.</p></div><div class="item"><h3>계정과 기록은 어떻게 지우나요?</h3><p>앱의 설정에서 로그아웃하거나 계정을 삭제(회원 탈퇴)할 수 있습니다. 계정을 삭제하면 클라우드에 저장된 일기·다짐·대화와 계정 정보가 즉시 삭제되며 되돌릴 수 없습니다. 로그인하지 않아도 기록과 다짐은 휴대폰에만 저장할 수 있습니다.</p></div><div class="item"><h3>로그인이 꼭 필요한가요?</h3><p>아니요. 로그인하지 않아도 기록과 다짐은 휴대폰에 저장되고 그대로 쓸 수 있습니다. 로그인하면 기록·다짐·대화가 클라우드에 동기화되어 기기를 바꿔도 이어집니다.</p></div><div class="item"><h3>기록을 잠글 수 있나요?</h3><p>설정에서 Face ID(또는 기기 암호) 잠금을 켤 수 있습니다. 기기에 Face ID·암호가 없으면 먼저 설정해 주세요.</p></div><div class="item"><h3>테마는 바꿀 수 있나요?</h3><p>기본은 새벽 블랙 테마이고, 설정 → 테마에서 라이트 테마로 바꿀 수 있습니다.</p></div><div class="item"><h3>AI 답변은 어떻게 만들어지나요?</h3><p>쓰신 고민과 앞선 대화를 AI 회사 Anthropic(미국)에 보내 답변을 만듭니다. 로그인하지 않은 경우 운영자 서버에는 고민 내용을 저장하지 않습니다. 답변은 철학자의 사상을 참고해 AI가 쓴 글이며 실제 철학자의 발언이나 전문 상담이 아닙니다. 설정에서 AI 전송 동의를 철회할 수 있지만, 그 경우 답변을 받을 수 없습니다.</p></div></div></section><section class="card"><h2>위급할 때</h2><p>새벽사유의 글은 AI가 만들며 의학적 진단이나 전문 상담을 대신하지 않습니다. 지금 위험하다고 느껴지면 앱의 도움 카드를 보거나 바로 전화하세요.</p><div class="callout"><strong>위급한 상황이라면</strong><br>한국: 자살예방 상담전화 109 · 여성긴급전화 1366 · 경찰 112 · 응급 119<br>미국·캐나다: 988 (Suicide &amp; Crisis Lifeline) · 911<br>그 밖의 국가: findahelpline.com</div></section><section class="card"><h2>문의하기</h2><p>이용 중 생긴 문제, 결제·환불 문의, 기능 제안을 받습니다. 사용 중인 기기와 상황을 함께 알려주시면 더 빨리 도와드릴 수 있습니다.</p><a class="btn-mail" href="mailto:weours26@gmail.com?subject=%5BDawn%20Musings%5D%20Support">✉ weours26@gmail.com</a><p class="note">영업일 기준 2일 안에 답장드립니다.</p></section><section class="card"><h2>앱 정보</h2><dl class="info-grid"><dt>앱</dt><dd>새벽사유 (Dawn Musings)</dd><dt>버전</dt><dd>2.0.0</dd><dt>지원 기기</dt><dd>iPhone · Android</dd><dt>지원 언어</dt><dd>한국어 · English</dd><dt>운영자</dt><dd>위!아워즈 · 정세원</dd><dt>이메일</dt><dd><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></dd></dl></section>
+</section>
+<section class="doc" lang="en" id="doc-en">
+<div class="hero"><span class="kicker">DAWN MUSINGS · SUPPORT</span><h1>Help &amp; Support</h1><p class="updated">Effective and last updated: December 28, 2026</p><p class="lede">Answers to common questions. If nothing here helps, email us and we will reply within 2 business days.</p></div><section class="card"><div class="qa"><div class="item"><h3>What is Dawn Musings?</h3><p>A journal app for the worries that keep going in circles when you think about them alone. You write, and AI looks at it through a philosopher’s eyes: Ask me (one good question to help you find your own answer), Tell me (understand why it feels hard and find one small step for today), six perspectives (Socrates, Aristotle, Epictetus, Zhuangzi, Confucius, Nietzsche), Keep talking (the “but…” that’s still left), and a look back a few days later at how your note went.</p></div><div class="item"><h3>How do I get replies? Do I need a subscription?</h3><p>Replies are available to subscribers only, up to 200 a month (20 a day). No free replies are offered. If you are not subscribed, tapping reply opens the subscription screen.</p></div><div class="item"><h3>How much is the subscription?</h3><p>Monthly is ₩7,900 and yearly is ₩69,000 (about ₩5,750 a month). There is no free trial. The actual price is the one shown in the app; in other countries Apple or Google sets it in local currency.</p></div><div class="item"><h3>How do I cancel my subscription?</h3><p>iPhone: Settings → your name → Subscriptions → Dawn Musings.<br>Android: Google Play app → profile → Payments &amp; subscriptions → Subscriptions → Dawn Musings.<br>Deleting the app does not cancel the subscription.</p></div><div class="item"><h3>How do I get a refund?</h3><p>Request App Store refunds from Apple at reportaproblem.apple.com, and Google Play refunds through Google Play Help.</p></div><div class="item"><h3>How do I delete my account and journal?</h3><p>You can sign out or delete your account in the app’s Settings. Deleting your account immediately deletes your cloud entries, notes, conversations and account information, and cannot be undone. Without signing in, your journal stays on this phone only.</p></div><div class="item"><h3>Is signing in required?</h3><p>No. Without signing in, your entries and notes stay on your phone and work as normal. When you sign in, your entries, notes and conversations sync to the cloud so they follow you to a new device.</p></div><div class="item"><h3>Can I lock my journal?</h3><p>You can turn on Face ID (or device passcode) lock in Settings. If Face ID or a passcode is not set up on your device, set it up first.</p></div><div class="item"><h3>Can I change the theme?</h3><p>Dawn Black is the default. You can switch to the Light theme in Settings → Theme.</p></div><div class="item"><h3>How are AI replies written?</h3><p>What you write and the earlier conversation are sent to the AI company Anthropic (USA) to write a reply. If you are not signed in, our server does not store what you write. Replies are written by AI drawing on philosophers’ ideas and are not real quotes or professional counseling. You can withdraw your AI consent in Settings, but then replies are not available.</p></div></div></section><section class="card"><h2>In a crisis</h2><p>Replies are written by AI and are not medical advice or professional counseling. If you feel you are in danger right now, look at the help card in the app or call right away.</p><div class="callout"><strong>In a crisis</strong><br>Korea: Suicide prevention line 109 · Women’s emergency line 1366 · Police 112 · Emergency 119<br>US &amp; Canada: 988 (Suicide &amp; Crisis Lifeline) · 911<br>Elsewhere: findahelpline.com</div></section><section class="card"><h2>Contact us</h2><p>Problems while using the app, billing questions and feature ideas are all welcome. Telling us your device and what happened helps us help faster.</p><a class="btn-mail" href="mailto:weours26@gmail.com?subject=%5BDawn%20Musings%5D%20Support">✉ weours26@gmail.com</a><p class="note">We usually reply within 2 business days.</p></section><section class="card"><h2>App info</h2><dl class="info-grid"><dt>App</dt><dd>Dawn Musings (새벽사유)</dd><dt>Version</dt><dd>2.0.0</dd><dt>Devices</dt><dd>iPhone · Android</dd><dt>Languages</dt><dd>English · 한국어</dd><dt>Operator</dt><dd>we!ours · Jeong Sewon</dd><dt>Email</dt><dd><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></dd></dl></section>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="foot-links"><a data-nav="privacy" data-href="privacy.html" href="privacy.html">Privacy Policy</a><a data-nav="terms" data-href="terms.html" href="terms.html">Terms of Use</a><a data-nav="support" data-href="support.html" href="support.html">Help & Support</a></div>
+  <p>© 2026 we!ours · Dawn Musings</p>
+  <p><a href="mailto:weours26@gmail.com">weours26@gmail.com</a></p>
+</footer>
+<script>
+(function(){
+var KEY='legal.lang';
+var H=document.documentElement;
+var LANGS=["ko", "en"];
+var TITLES={"ko": "도움말·문의 · 새벽사유", "en": "Help & Support · Dawn Musings"};
+var DESCS={"ko": "새벽사유 도움말 — 구독 해지와 환불, 계정과 기록, AI 답변 안내, 위급 시 연락처.", "en": "Dawn Musings help — cancelling and refunds, account and journal, how AI replies work, crisis contacts."};
+var LABELS={"ko": {"privacy": "개인정보 처리방침", "terms": "이용약관", "support": "도움말·문의"}, "en": {"privacy": "Privacy Policy", "terms": "Terms of Use", "support": "Help & Support"}};
+var btns=Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+var navs=Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+function apply(lang,persist){
+  if(LANGS.indexOf(lang)<0)lang=LANGS[0];
+  H.setAttribute('data-lang',lang);H.setAttribute('lang',lang);
+  if(persist){try{localStorage.setItem(KEY,lang);}catch(e){}}
+  if(TITLES[lang])document.title=TITLES[lang];
+  var md=document.querySelector('meta[name="description"]');
+  if(md&&DESCS[lang])md.setAttribute('content',DESCS[lang]);
+  btns.forEach(function(b){var on=b.getAttribute('data-lang-btn')===lang;b.setAttribute('aria-pressed',on?'true':'false');});
+  navs.forEach(function(a){
+    var k=a.getAttribute('data-nav');
+    if(LABELS[lang]&&LABELS[lang][k])a.textContent=LABELS[lang][k];
+    var base=a.getAttribute('data-href');
+    if(base){a.setAttribute('href',base+'?lang='+lang);}
+  });
+}
+btns.forEach(function(b){b.addEventListener('click',function(){
+  var lang=b.getAttribute('data-lang-btn');apply(lang,true);
+  try{history.replaceState(null,'',location.pathname+'?lang='+lang+location.hash);}catch(e){}
+});});
+apply(H.getAttribute('data-lang')||'en',false);
+})();
+</script>
+</body>
+</html>
